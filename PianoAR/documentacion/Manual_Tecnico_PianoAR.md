@@ -816,30 +816,30 @@ En la propuesta inicial del proyecto se realizó una estimación integral de mer
 | **Accesorios** | Cables MIDI a USB y USB-C a USB | \$378.00 | **\$0.00** | Ya se contaba con los cables necesarios. |
 | **Accesorios** | Impresión de Marcadores AR | N/A | **\$0.00** | Descartado gracias a la transición al sistema de calibración táctil con guía en pantalla. |
 | **Recursos Humanos** | Trabajo de Desarrollo (Propio) | \$23,200.00 | **\$0.00** | Desarrollado íntegramente por el autor del proyecto como parte de la asignatura. |
-| **Servicios** | Consumo de energía eléctrica (Luz) | \$91.35 | **\$900.00** | Costo real estimado por los 3 meses de desarrollo continuo y pruebas. |
+| **Servicios** | Consumo de energía eléctrica (Luz) | \$91.35 | **\$91.35** | Costo real estimado por los 3 meses de desarrollo continuo y pruebas. |
 | **Legal** | Registros ante IMPI e INDAUTOR | \$3,149.00 | **\$0.00** | No realizados durante la fase de prototipo académico. |
-| **COSTO TOTAL DEL PROYECTO** | | **\$59,024.00 MXN** | **\$1,337.30 MXN** | **Ahorro del 97.7% respecto al presupuesto bruto inicial.** |
+| **COSTO TOTAL DEL PROYECTO** | | **\$59,024.00 MXN** | **\$528.65 MXN** | **Ahorro del 99.1% respecto al presupuesto bruto inicial.** |
 
 ### Actualización del Análisis de Viabilidad
 1. **Viabilidad Comercial y Modelo de Negocio (Enfoque B2B para Escuelas de Música con Producción Musical):**
    * El proyecto está concebido estratégicamente como un **software para su venta o licenciamiento a escuelas e instituciones de música que cuenten con un área o departamento de producción musical**.
    * Este enfoque resuelve de raíz dos de los mayores obstáculos en las aplicaciones musicales comerciales: el alto costo del licenciamiento de derechos de autor (sincronización mecánica y fonogramas de terceros) y la limitación de tener un catálogo cerrado. Al adquirir el software, los propios profesores y estudiantes avanzados del área de producción musical de la escuela pueden elaborar, arreglar y exportar sus propias pistas de audio (`.ogg`/`.mp3`) y archivos MIDI (`.mid`) a través de software DAW (como FL Studio, Ableton o Logic) e integrarlos directamente al programa, logrando una biblioteca musical 100% propia, pedagógicamente adaptada a su plan de estudios y libre de pagos de regalías externas.
-2. **Viabilidad Financiera e Institucional (Basada en el Costo Real de \$1,337.30 MXN):**
-   * Al haber requerido una inversión real directa de tan solo **\$1,337.30 MXN** (correspondiente a Canva Pro, el tripie para celular y el suministro eléctrico de 3 meses), el riesgo financiero del proyecto es prácticamente nulo y su rentabilidad es inmediata desde la primera licencia o suscripción colocada.
+2. **Viabilidad Financiera e Institucional (Basada en el Costo Real de \$528.65 MXN):**
+   * Al haber requerido una inversión real directa de tan solo **\$528.65 MXN** (correspondiente a Canva Pro, el tripie para celular y el suministro eléctrico de 3 meses), el riesgo financiero del proyecto es prácticamente nulo y su rentabilidad es inmediata desde la primera licencia o suscripción colocada.
    * Para una escuela de música cliente, donde los ingresos por un alumno de licenciatura rondan los **\$75,600 MXN** (4 años), para un diplomado son de **\$50,400 MXN** (6 cuatrimestres) y para cursos intensivos son de **\$12,735 MXN** (3 cuatrimestres), adquirir esta herramienta representa una inversión mínima que se recupera por completo con **evitar la deserción escolar de un solo alumno**, además de funcionar como un diferenciador tecnológico en clases muestra.
 3. **Viabilidad Técnica y Operativa (Superación del reto de iluminación y seguimiento):**
    * En la propuesta inicial se identificó como el mayor riesgo operativo que el seguimiento por marcador impreso (*Image Target*) fallara o temblara ante sombras, reflejos en las teclas blancas o movimientos de la cámara en los salones de clase.
    * **Actualización tras la implementación:** Este riesgo fue mitigado con éxito al implementar en `AnclajePianoAR.cs` el sistema de **Calibración Espacial Táctil con Silueta Guía** y bloqueo de posición (`modoCalibracionActivo = false` durante la práctica). Una vez que el alumno o profesor alinea la plantilla con el teclado del aula y confirma la calibración, el contenedor 3D queda anclado de forma estable utilizando la odometría visual-inercial de ARCore sin depender de un marcador de papel físico, manteniendo una tasa fluida superior a 30 FPS gracias al *Object Pooling* y al consumo de notas en `Y = 0`.
 
 ### Determinación del Precio de Venta y Licenciamiento (Basado en el Costo Real)
-Tomando como base el **costo real de desarrollo de \$1,337.30 MXN** y el modelo de venta B2B para escuelas de música con área de producción musical, fue posible establecer precios sumamente competitivos y accesibles para las instituciones educativas que garantizan una recuperación inmediata desde el primer cliente:
+Tomando como base el **costo real de desarrollo de \$528.65 MXN** y el modelo de venta B2B para escuelas de música con área de producción musical, fue posible establecer precios sumamente competitivos y accesibles para las instituciones educativas que garantizan una recuperación inmediata desde el primer cliente:
 
 1. **Modalidad de Licencia Institucional por Escuela (Pago Único del Software Base):**
    * **Precio de Venta por Escuela:** **\$6,500.00 MXN** (Pago único por licencia de uso institucional en las aulas de la escuela, entregando el sistema listo para que su departamento de producción musical integre sus propios archivos MIDI y pistas de audio sin límite de canciones).
-   * **Punto de Equilibrio y Retorno de Inversión Real:** Con la venta a **1 sola escuela de música** se cubre casi **5 veces el costo real total del proyecto (\$1,337.30 MXN)**, generando una utilidad neta inmediata de **\$5,162.70 MXN** desde la primera venta. Incluso si se decidiera amortizar también el valor comercial de las horas de desarrollo (\$23,200.00 MXN), el punto de equilibrio total se alcanza con solo **4 escuelas clientes**.
+   * **Punto de Equilibrio y Retorno de Inversión Real:** Con la venta a **1 sola escuela de música** se cubre casi **5 veces el costo real total del proyecto (\$528.65 MXN)**, generando una utilidad neta inmediata de **\$5,162.70 MXN** desde la primera venta. Incluso si se decidiera amortizar también el valor comercial de las horas de desarrollo (\$23,200.00 MXN), el punto de equilibrio total se alcanza con solo **4 escuelas clientes**.
 2. **Modalidad de Suscripción Institucional Accesible (Licencia Anual o Mensual + Soporte):**
    * **Precio de Suscripción por Escuela:** **\$3,600.00 MXN anuales** (equivalente a **\$300.00 MXN al mes** por institución, incluyendo actualizaciones de compatibilidad con Android/ARCore y asesoría para la carga de nuevo repertorio MIDI creado por la escuela).
-   * **Punto de Equilibrio en Suscripción:** Con **1 sola escuela suscrita por un semestre** (o 5 meses de suscripción mensual = \$1,500.00 MXN) se recupera el **100% del costo real desembolsado (\$1,337.30 MXN)**, convirtiendo todas las mensualidades y escuelas adicionales en ganancia neta directa.
+   * **Punto de Equilibrio en Suscripción:** Con **1 sola escuela suscrita por un semestre** (o 5 meses de suscripción mensual = \$1,500.00 MXN) se recupera el **100% del costo real desembolsado (\$528.65 MXN)**, convirtiendo todas las mensualidades y escuelas adicionales en ganancia neta directa.
 
 ---
 
